@@ -9,16 +9,16 @@ This portfolio documents my hands-on learning in security engineering, infrastru
 | Project | Focus | Status |
 |---|---|---|
 | [Wazuh SIEM](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) | Endpoint monitoring and alert analysis | Completed |
-| Suricata IDS | Network detection | Planned documentation |
+| [Suricata IDS](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab/blob/main/docs/suricata-ids.md) | Network detection | Completed |
 | Nessus | Vulnerability assessment | Planned documentation |
 | FortiGate | Firewall policy and segmentation | Planned documentation |
-| Sysmon | Windows telemetry | Planned documentation |
+| [Sysmon](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab/blob/main/docs/sysmon.md) | Windows telemetry | Completed |
 | Linux hardening | Secure configuration | Planned documentation |
 | Network segmentation | VLANs and access control | Planned documentation |
 | Authentication investigation | Incident response | Planned documentation |
 | IT asset audit | Asset lifecycle and risk | Planned documentation |
 
-Wazuh SIEM is complete within its documented lab scope. Original screenshots and raw logs remain optional evidence additions.
+Wazuh SIEM, Suricata IDS and Sysmon are complete within their documented lab scope and originate from the same collaborative Mini SOC project. Original screenshots and raw logs remain optional evidence additions.
 
 ## Approach
 - Define scope and architecture.
