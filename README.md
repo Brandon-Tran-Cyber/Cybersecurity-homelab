@@ -8,7 +8,7 @@ This portfolio documents my hands-on learning in security engineering, infrastru
 
 | Project | Focus | Status |
 |---|---|---|
-| [Wazuh SIEM](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) | Endpoint monitoring and alert analysis | Documentation in progress |
+| [Wazuh SIEM](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) | Endpoint monitoring and alert analysis | Completed |
 | Suricata IDS | Network detection | Planned documentation |
 | Nessus | Vulnerability assessment | Planned documentation |
 | FortiGate | Firewall policy and segmentation | Planned documentation |
@@ -17,6 +17,8 @@ This portfolio documents my hands-on learning in security engineering, infrastru
 | Network segmentation | VLANs and access control | Planned documentation |
 | Authentication investigation | Incident response | Planned documentation |
 | IT asset audit | Asset lifecycle and risk | Planned documentation |
+
+Wazuh SIEM is complete within its documented lab scope. Original screenshots and raw logs remain optional evidence additions.
 
 ## Approach
 - Define scope and architecture.
