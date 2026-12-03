@@ -20,3 +20,14 @@ Review detection-only signatures before changing enforcement, restrict administr
 
 ## Evidence and scope
 Sources: baseconfig.conf, module11.conf, module12 configuration backup, newswitchports.conf and intrusionprevention.log; COMP-1284 coursework. Raw backups and logs are deliberately not published. All original IP addresses, credentials, device identifiers and payloads are excluded. Nessus and antivirus results are not established by these files.
+
+## Proposed control validation
+
+| Control | Test | Expected outcome |
+|---|---|---|
+| WAN to DMZ | Approved service request | Only documented services allowed |
+| IPS | Authorized benign test signature | Logged action matches policy |
+| Management | Unauthorized segment request | Denied |
+| Updates | Review FortiGuard connectivity | Current signatures where licensed |
+
+Historical IPS evidence: three critical events dropped and two medium events detected. These are not proof of successful exploitation. Tests above are proposed, not executed.
