@@ -9,3 +9,21 @@ Academic lab work combining Ubuntu Wazuh deployment and CTF assessment. Document
 ## Publication scope
 
 Sanitized educational summary. No original IP addresses, credentials, raw logs or restricted coursework files are included.
+
+## Administration and assessment workflow
+| Area | Documented activity | Further validation |
+|---|---|---|
+| Services | Agent and IDS service management | Review enabled services |
+| Network | Address and route troubleshooting | Verify required listeners |
+| Integrity | File changes exercised in monitored directory | Correlate each event with alert |
+| Permissions | SUID and file access assessment | Review privileged binaries |
+
+Illustrative read-only audit commands (not a claim that all were run):
+```bash
+systemctl --failed
+ss -lntup
+ip route
+find / -xdev -type f -perm -4000 2>/dev/null
+```
+
+Review SSH policy and firewall rules before making changes; preserve authorized administrative access.
