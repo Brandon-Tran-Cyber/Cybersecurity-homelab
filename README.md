@@ -1,64 +1,45 @@
-# Cybersecurity Lab and Academic Portfolio
+# Brandon Tran | Cybersecurity Portfolio
 
-**Brandon Tran | Cybersecurity student | RRC Polytech**
+Cybersecurity student at RRC Polytech, focused on security engineering, infrastructure protection, detection and incident response.
 
-This portfolio documents my hands-on learning in security engineering, infrastructure security, monitoring and risk management. Projects are developed in authorized lab environments.
+## Explore my work
 
-## Featured technical projects
-
-| Project | Technical focus |
+| Repository | Focus |
 |---|---|
-| [Mini SOC](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) | Centralized telemetry, IDS, FIM and troubleshooting |
-| [FortiGate](projects/fortigate-firewall.md) | Firewall and IPS analysis |
-| [Nessus](projects/nessus.md) | Vulnerability assessment and remediation |
-| [Northgate DFIR](projects/incident-investigation.md) | Incident reconstruction and forensic evidence |
-| [Enterprise architecture](projects/enterprise-network.md) | Segmentation and cloud security design |
+| [Mini SOC](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) | Wazuh, Suricata, Sysmon, FIM |
+| [Vulnerability management](https://github.com/Brandon-Tran-Cyber/Vulnerability-Management) | Nessus, Northgate, CTF |
+| [Incident response](https://github.com/Brandon-Tran-Cyber/Digital-Forensics-Incident-Response) | Northgate forensic investigation |
+| [Network engineering](https://github.com/Brandon-Tran-Cyber/Network-Security-Engineering) | FortiGate, segmentation, LAN/cloud design, Apache, wireless |
+| [Identity security](https://github.com/Brandon-Tran-Cyber/Identity-Access-Management) | Entra MFA and business cases |
+| [Risk and governance](https://github.com/Brandon-Tran-Cyber/Cybersecurity-Risk-Governance) | Risk register, ITAM, awareness |
+| [Enterprise ITSM](https://github.com/Brandon-Tran-Cyber/Enterprise-IT-Service-Management) | Freshservice and capability roadmap |
 
-```mermaid
-flowchart LR
- A[Infrastructure security] --> B[Monitoring and detection]
- B --> C[Investigation]
- C --> D[Remediation and governance]
- D --> A
-```
+## Featured projects
 
-This diagram represents the portfolio's learning themes, not a single integrated deployment.
+- [Mini SOC](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) — endpoint telemetry, network alerts and file integrity monitoring in a collaborative virtual lab.
+- [Northgate incident investigation](projects/incident-investigation.md) — Windows audit events, packet analysis and forensic recovery.
+- [Northgate vulnerability assessment](projects/northgate-vulnerability.md) — documented credential exposure and SQL injection findings.
+- [FortiGate firewall](projects/fortigate-firewall.md) — configuration analysis and IPS detection/enforcement evidence.
+- [Northgate risk assessment](projects/northgate-risk.md) — configuration baseline, risk register and quantitative analysis.
+- [Enterprise MFA](projects/mfa.md) — collaborative Entra ID rollout proposal and change planning.
 
-## Project portfolio — 15 documented projects
+## Academic navigation
 
-| Project | Focus | Status |
-|---|---|---|
-| [Wazuh SIEM](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) | Endpoint monitoring and alert analysis | Completed |
-| [Suricata IDS](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab/blob/main/docs/suricata-ids.md) | Network detection | Completed |
-| [Nessus](projects/nessus.md) | Vulnerability assessment | Completed lab |
-| [FortiGate](projects/fortigate-firewall.md) | Firewall policy and IPS | Completed |
-| [Sysmon](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab/blob/main/docs/sysmon.md) | Windows telemetry | Completed |
-| [Linux security administration](projects/linux-security.md) | Monitoring and security assessment | Completed scoped lab |
-| [Network segmentation](projects/network-segmentation.md) | VLANs and access control | Completed |
-| [Northgate DFIR](projects/incident-investigation.md) | Incident reconstruction | Documented investigation |
-| [IT asset audit](projects/asset-audit.md) | Asset security risk | Completed case study |
-| [CTF](projects/ctf.md) | Authorized penetration testing | Completed lab |
-| [Enterprise MFA](projects/mfa.md) | Identity security | Completed proposal |
-| [Asset lifecycle](projects/asset-lifecycle.md) | Risk-based replacement | Completed case study |
-| [Security awareness](projects/security-awareness.md) | Employee guidance | Completed coursework |
-| [Enterprise LAN and cloud](projects/enterprise-network.md) | Secure architecture | Completed proposal |
-| [Apache](projects/apache.md) | Web infrastructure | Documented prototype |
+### Term 1 — Winter 2026
+- [Mini SOC](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) — Wazuh, [Suricata](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab/blob/main/docs/suricata-ids.md) and [Sysmon](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab/blob/main/docs/sysmon.md); one collaborative lab.
+- COMP-1284: [FortiGate](projects/fortigate-firewall.md), [segmentation](projects/network-segmentation.md), [Nessus](projects/nessus.md).
 
-Wazuh SIEM, Suricata IDS and Sysmon are complete within their documented lab scope and originate from the same collaborative Mini SOC project. Original screenshots and raw logs are not published.
+### Term 2 — Fall 2026
+- Security Foundations: [vulnerability management](projects/northgate-vulnerability.md), [DFIR](projects/incident-investigation.md), [risk assessment](projects/northgate-risk.md).
+- COMP-1309 ITSM: [enterprise MFA](projects/mfa.md), [Northstar MFA](projects/northstar-mfa.md), [asset audit](projects/asset-audit.md), [asset lifecycle](projects/asset-lifecycle.md).
+- COMP-1310: [LAN/cloud design](projects/enterprise-network.md), [Apache](projects/apache.md), [wireless performance](projects/wireless-performance.md), [physical network documentation](projects/network-documentation.md).
+- COMP-1312: [Miners Bank roadmap](projects/miners-roadmap.md) — group work in progress.
+- Additional coursework: [CTF](projects/ctf.md), [security awareness](projects/security-awareness.md), [Freshservice](projects/freshservice.md), [Linux administration](projects/linux-security.md) (cross-term).
 
-FortiGate and network segmentation document a separate academic networking lab, not a personal network. Completion refers to the documented scope; unverified enforcement tests are identified in the project notes. Original school IPs and raw configurations are excluded.
+## Technical toolkit
 
-## Evidence and reproducibility
-Each project distinguishes documented findings from proposed tests or illustrative configurations. Diagrams are reconstructed from documented scope or explicitly labeled proposals. Raw screenshots and logs are withheld pending redaction and publication permission.
+Wazuh · Suricata · Sysmon · Nessus · FortiGate · Wireshark · Nmap · SQLmap · Windows · Ubuntu · Kali Linux · VMware · Apache
 
-## Approach
-- Define scope and architecture.
-- Configure controls in an isolated lab.
-- Validate expected behavior and record actual results.
-- Document findings, limitations and remediation.
-- Redact credentials, personal information and restricted coursework.
+## Evidence and integrity
 
-## Tools
-VMware Workstation, Ubuntu, Windows, Kali Linux, Wazuh, Suricata, Nessus, FortiGate and Sysmon.
-
-Completed documentation does not imply production deployment or verification of every recommended control. Several projects share underlying academic labs. Evidence limitations are recorded in each project.
+All practical security testing was conducted in authorized academic environments. Project summaries distinguish documented observations from proposed designs, estimates and future tests. Group work is identified; no production experience or unverified outcomes are claimed. Original credentials, sensitive data and unredacted screenshots are withheld. Specialist repositories contain curated copies of project documentation; original links are retained for continuity.
