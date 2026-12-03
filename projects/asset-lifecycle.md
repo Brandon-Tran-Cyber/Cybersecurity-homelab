@@ -9,3 +9,22 @@ Academic financial institution case study. Recommended replacing Server A and De
 ## Publication scope
 
 Sanitized educational summary. No original IP addresses, credentials, raw logs or restricted coursework files are included.
+
+## Decision workflow
+```mermaid
+flowchart TD
+ A[Review asset] --> B[Assess security and support]
+ B --> C[Assess business impact and cost]
+ C --> D[Select maintain upgrade replace or retire]
+ D --> E[Approve and validate change]
+```
+
+| Asset | Proposed acceptance criterion |
+|---|---|
+| Server A | Supported replacement; database availability and recovery tested |
+| Laptop B | Continued patch and protection compliance |
+| Desktop C | Reporting workload and patch compliance validated |
+| Firewall D | Supported firmware; policies and connectivity retested |
+| Laptop E | Access revoked; custody and secure disposal recorded |
+
+These are proposed acceptance criteria, not executed tests.
