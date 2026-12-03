@@ -9,3 +9,21 @@ Academic simulated investigation, November 2026. Recovered conversation notes de
 ## Publication scope
 
 Sanitized educational summary. No original IP addresses, credentials, raw logs or restricted coursework files are included.
+
+## Reconstructed sequence (prior notes)
+```mermaid
+flowchart LR
+ A[Failed logins] --> B[Successful logon]
+ B --> C[Share access]
+ C --> D[Batch execution]
+ D --> E[Security log cleared]
+ E --> F[Logoff]
+```
+
+| Evidence source | Analytical purpose |
+|---|---|
+| Windows security events | Correlate authentication and log clearing |
+| Packet capture | Inspect transport security |
+| Forensic disk image | Recover deleted artifact |
+
+Recommended revalidation: hash original evidence, record timezone, correlate account and host identifiers, verify event records and preserve chain of custody. A successful login following failures is suspicious but alone does not establish attribution. No original exports available for independent confirmation.
