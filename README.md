@@ -43,3 +43,9 @@ Wazuh · Suricata · Sysmon · Nessus · FortiGate · Wireshark · Nmap · SQLma
 ## Evidence and integrity
 
 All practical security testing was conducted in authorized academic environments. Project summaries distinguish documented observations from proposed designs, estimates and future tests. Group work is identified; no production experience or unverified outcomes are claimed. Original credentials, sensitive data and unredacted screenshots are withheld. Specialist repositories contain curated copies of project documentation; original links are retained for continuity.
+
+## Independent learning in progress
+
+- [Engineering roadmap](roadmap/README.md)
+- [Active Directory lab plan](roadmap/active-directory.md) — planned.
+- [Python authentication summary starter](automation/README.md) — starter code, owner execution pending.
