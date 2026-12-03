@@ -1,29 +1,24 @@
-# Northgate Digital Forensics and Incident Response
+# Northgate — Digital Forensics and Incident Response
 
-Author: Brandon Tran
+Author: Brandon Tran | Term 2 Security Foundations, Module 6 | November 2026
 
-## Scope, findings and limitations
+Authorized simulated incident investigation. Original worksheet and embedded screenshots document SIEM analysis, Windows event review, packet analysis and deleted file recovery.
 
-Academic simulated investigation, November 2026. Recovered conversation notes describe 47 failed authentication attempts, subsequent successful service-account login (4624), file share access, suspicious batch execution, security log clearing (1102) and logoff. Notes also describe Wireshark analysis of cleartext HTTP credentials and recovery of a deleted batch file. Recommended credential rotation, encrypted transport, centralized logging and preservation of forensic evidence. Original forensic exports not recovered; findings are reported from prior investigation notes, not independently revalidated. Identifiers and credentials omitted.
+| Evidence | Finding |
+|---|---|
+| Authentication records | 47 failed attempts followed by successful service-account logon (4624) |
+| Share activity | HR and IT share access |
+| Recovered batch artifact | Suspicious payroll collection behavior |
+| Windows audit records | Security log cleared (1102), followed by logoff |
+| Wireshark | Credentials exposed in unencrypted HTTP traffic |
 
-## Publication scope
-
-Sanitized educational summary. No original IP addresses, credentials, raw logs or restricted coursework files are included.
-
-## Reconstructed sequence (prior notes)
 ```mermaid
 flowchart LR
- A[Failed logins] --> B[Successful logon]
+ A[Failed logons] --> B[Successful logon]
  B --> C[Share access]
- C --> D[Batch execution]
- D --> E[Security log cleared]
+ C --> D[Suspicious batch activity]
+ D --> E[Audit log cleared]
  E --> F[Logoff]
 ```
 
-| Evidence source | Analytical purpose |
-|---|---|
-| Windows security events | Correlate authentication and log clearing |
-| Packet capture | Inspect transport security |
-| Forensic disk image | Recover deleted artifact |
-
-Recommended revalidation: hash original evidence, record timezone, correlate account and host identifiers, verify event records and preserve chain of custody. A successful login following failures is suspicious but alone does not establish attribution. No original exports available for independent confirmation.
+Sequence reconstructed from worksheet; packet evidence does not establish how the service-account password was obtained. Actual exfiltration and attacker attribution are not established. Recommend credential rotation, encrypted transport, least privilege, centralized logging and evidence preservation. Original forensic exports unavailable for independent replay. Source: Module6_Tran.docx. Credentials, identifiers and raw evidence withheld.
