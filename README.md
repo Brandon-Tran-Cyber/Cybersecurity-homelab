@@ -11,14 +11,16 @@ This portfolio documents my hands-on learning in security engineering, infrastru
 | [Wazuh SIEM](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) | Endpoint monitoring and alert analysis | Completed |
 | [Suricata IDS](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab/blob/main/docs/suricata-ids.md) | Network detection | Completed |
 | Nessus | Vulnerability assessment | Planned documentation |
-| FortiGate | Firewall policy and segmentation | Planned documentation |
+| [FortiGate](projects/fortigate-firewall.md) | Firewall policy and IPS | Completed |
 | [Sysmon](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab/blob/main/docs/sysmon.md) | Windows telemetry | Completed |
 | Linux hardening | Secure configuration | Planned documentation |
-| Network segmentation | VLANs and access control | Planned documentation |
+| [Network segmentation](projects/network-segmentation.md) | VLANs and access control | Completed |
 | Authentication investigation | Incident response | Planned documentation |
 | IT asset audit | Asset lifecycle and risk | Planned documentation |
 
 Wazuh SIEM, Suricata IDS and Sysmon are complete within their documented lab scope and originate from the same collaborative Mini SOC project. Original screenshots and raw logs remain optional evidence additions.
+
+FortiGate and network segmentation document a separate academic networking lab, not a personal network. Completion refers to the documented scope; unverified enforcement tests are identified in the project notes. Original school IPs and raw configurations are excluded.
 
 ## Approach
 - Define scope and architecture.
