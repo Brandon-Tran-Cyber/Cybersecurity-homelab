@@ -9,3 +9,23 @@ Academic collaborative lab, April 2026. Nessus scans covered LAN, DMZ and wirele
 ## Publication scope
 
 Sanitized educational summary. No original IP addresses, credentials, raw logs or restricted coursework files are included.
+
+## Assessment workflow
+```mermaid
+flowchart LR
+ S[Nessus scanner] --> L[LAN]
+ S --> D[DMZ]
+ S --> W[Wireless]
+ L --> R[Findings review]
+ D --> R
+ W --> R
+ R --> P[Remediation plan]
+```
+
+| Finding | Risk | Recommended validation |
+|---|---|---|
+| ICMP timestamp disclosure | Reconnaissance information | Restrict timestamp requests and rescan |
+| TLS configuration concerns | Potential weak transport settings | Inspect supported protocols and certificates |
+| Authentication failure | Incomplete host visibility | Configure approved scan credentials and verify successful authentication |
+
+No exact plugin IDs, counts or CVEs are available. Zero reported high findings is not proof of a secure network.
