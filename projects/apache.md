@@ -9,3 +9,19 @@ Academic website prototype, November 2026. Used XAMPP and Apache with custom HTT
 ## Publication scope
 
 Sanitized educational summary. No original IP addresses, credentials, raw logs or restricted coursework files are included.
+
+## Prototype architecture
+```mermaid
+flowchart LR
+ B[Browser] --> A[Apache via XAMPP]
+ A --> H[HTML pages]
+ H --> C[CSS and JavaScript]
+```
+
+Illustrative local-only Apache configuration, not the original file:
+```apache
+Listen 127.0.0.1:55080
+ServerName localhost:55080
+```
+
+Proposed verification: run Apache configuration syntax check, confirm listening socket, open each page, test navigation and JavaScript, and inspect TLS certificate trust separately. Do not expose a development XAMPP instance publicly.
