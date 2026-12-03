@@ -4,6 +4,26 @@
 
 This portfolio documents my hands-on learning in security engineering, infrastructure security, monitoring and risk management. Projects are developed in authorized lab environments.
 
+## Featured technical projects
+
+| Project | Technical focus |
+|---|---|
+| [Mini SOC](https://github.com/Brandon-Tran-Cyber/wazuh-siem-homelab) | Centralized telemetry, IDS, FIM and troubleshooting |
+| [FortiGate](projects/fortigate-firewall.md) | Firewall and IPS analysis |
+| [Nessus](projects/nessus.md) | Vulnerability assessment and remediation |
+| [Northgate DFIR](projects/incident-investigation.md) | Incident reconstruction and forensic evidence |
+| [Enterprise architecture](projects/enterprise-network.md) | Segmentation and cloud security design |
+
+```mermaid
+flowchart LR
+ A[Infrastructure security] --> B[Monitoring and detection]
+ B --> C[Investigation]
+ C --> D[Remediation and governance]
+ D --> A
+```
+
+This diagram represents the portfolio's learning themes, not a single integrated deployment.
+
 ## Project portfolio — 15 documented projects
 
 | Project | Focus | Status |
@@ -27,6 +47,9 @@ This portfolio documents my hands-on learning in security engineering, infrastru
 Wazuh SIEM, Suricata IDS and Sysmon are complete within their documented lab scope and originate from the same collaborative Mini SOC project. Original screenshots and raw logs are not published.
 
 FortiGate and network segmentation document a separate academic networking lab, not a personal network. Completion refers to the documented scope; unverified enforcement tests are identified in the project notes. Original school IPs and raw configurations are excluded.
+
+## Evidence and reproducibility
+Each project distinguishes documented findings from proposed tests or illustrative configurations. Diagrams are reconstructed from documented scope or explicitly labeled proposals. Raw screenshots and logs are withheld pending redaction and publication permission.
 
 ## Approach
 - Define scope and architecture.
