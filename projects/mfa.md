@@ -9,3 +9,22 @@ Academic collaborative case study, November 2026. Proposed MFA for 5,000 users u
 ## Publication scope
 
 Sanitized educational summary. No original IP addresses, credentials, raw logs or restricted coursework files are included.
+
+## Proposed identity architecture
+```mermaid
+flowchart LR
+ U[Employee] --> I[Identity provider]
+ I --> M[MFA policy and verification]
+ M --> A[Approved applications]
+ I --> L[Sign-in logs]
+```
+
+| Proposed acceptance test | Expected result |
+|---|---|
+| Enrolled user | Access after required verification |
+| Unenrolled user | Controlled enrollment or denial |
+| Lost authenticator | Verified recovery process |
+| Unexpected prompt | User rejects and reports |
+| Pilot failure | Approved rollback with compensating controls |
+
+Sequence: discovery, integration design, pilot, staged rollout, support handover. Confirm exact Duo/Entra integration and licensing before procurement.
