@@ -29,3 +29,14 @@ The module 12 worksheet reports the network working. IPS logs demonstrate WAN-to
 Use least-privilege inter-zone policies, test permitted and denied flows, isolate management access, verify wireless quarantine, and scan each authorized subnet.
 
 Sources: FortiGate configuration backups, intrusionprevention.log and module12 worksheet. All original IPs, credentials, SSIDs and device identifiers are omitted. No raw school configuration is published.
+
+## Proposed segmentation acceptance matrix
+
+| Source | Destination | Expected policy |
+|---|---|---|
+| Guest wireless | Internal LAN | Deny |
+| WAN | DMZ | Only explicitly published services |
+| DMZ | LAN | Deny unless documented dependency |
+| Authorized IT | Firewall management | Restricted access |
+
+Test each configuration snapshot independently and record source, destination, service, action and log evidence. These are proposed policies, not verified enforcement results.
