@@ -1,30 +1,18 @@
 # IT Asset Lifecycle Decisions
 
-Author: Brandon Tran
+Author: Brandon Tran | Term 2 ITSM | Academic case study
 
-## Scope, findings and limitations
+Risk-based replacement and maintenance decisions balance security, supportability, cost and continuity.
 
-Academic financial institution case study. Recommended replacing Server A and Desktop C, maintaining Laptop B, upgrading Firewall D and retiring Laptop E. Considered critical vulnerabilities, support expiry, maintenance costs, business continuity and former-employee assignment. Recommended controlled migration, firmware testing, access revocation and secure disposal. Source: IT_Asset_Lifecycle_Completed_Assignment.docx. Decisions are recommendations, not executed changes.
+| Proposed replacement | Cost |
+|---|---:|
+| Server F | $30,000 |
+| Server A | $25,000 |
+| Desktop C | $1,200 |
+| Total | $56,200 |
 
-## Publication scope
+Existing annual maintenance costs of $20,600 are not guaranteed savings. Maintain Laptop B where compliant; upgrade Firewall D after compatibility testing. Remove Laptop E from former employee assignment, revoke stale access, verify custody, sanitize and assess reassignment or disposal under policy. These are recommendations, not completed changes.
 
-Sanitized educational summary. No original IP addresses, credentials, raw logs or restricted coursework files are included.
+Proposed validation: migration and recovery tests, supported OS and firmware, encryption and endpoint protection, asset inventory reconciliation and documented disposal where appropriate.
 
-## Decision workflow
-```mermaid
-flowchart TD
- A[Review asset] --> B[Assess security and support]
- B --> C[Assess business impact and cost]
- C --> D[Select maintain upgrade replace or retire]
- D --> E[Approve and validate change]
-```
-
-| Asset | Proposed acceptance criterion |
-|---|---|
-| Server A | Supported replacement; database availability and recovery tested |
-| Laptop B | Continued patch and protection compliance |
-| Desktop C | Reporting workload and patch compliance validated |
-| Firewall D | Supported firmware; policies and connectivity retested |
-| Laptop E | Access revoked; custody and secure disposal recorded |
-
-These are proposed acceptance criteria, not executed tests.
+Source: IT asset lifecycle coursework, expanded eight-asset assessment.
