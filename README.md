@@ -49,3 +49,31 @@ All practical security testing was conducted in authorized academic environments
 - [Engineering roadmap](roadmap/README.md)
 - [Active Directory lab plan](roadmap/active-directory.md) — planned.
 - [Python authentication summary starter](automation/README.md) — starter code, owner execution pending.
+
+## Portfolio methodology and reading guide
+
+Start with the Mini SOC for implementation and troubleshooting, Northgate for assessment and incident reconstruction, and FortiGate for network controls. The identity and enterprise design repositories demonstrate planning rather than production deployment.
+
+| Evidence class | Meaning |
+|---|---|
+| Observed lab result | Recorded in original coursework or lab screenshots |
+| Academic assessment | Findings from supplied simulated systems or case data |
+| Proposed design | Architecture, budget or control recommendation not deployed |
+| Starter implementation | Code or plan requiring personal execution and validation |
+
+## Cross-project engineering workflow
+
+```mermaid
+flowchart LR
+ A[Requirements and scope] --> B[Baseline and architecture]
+ B --> C[Implementation or assessment]
+ C --> D[Evidence and validation]
+ D --> E[Risk and remediation]
+ E --> F[Documentation and improvement]
+```
+
+The projects illustrate complementary layers: network segmentation limits reachability; endpoint and network telemetry support detection; vulnerability assessments identify weaknesses; incident response correlates evidence; identity and governance reduce exposure and support controlled change. These are separate academic environments, not one deployed enterprise system.
+
+## Evidence handling
+
+Public documentation uses role labels instead of original addresses and avoids raw credentials, institutional identifiers and sensitive records. Historical Wazuh commits contain private lab addresses; history has not been rewritten. Redacted Sysmon and Northgate audit screenshots are linked in their specialist repositories. Original coursework is retained privately.
